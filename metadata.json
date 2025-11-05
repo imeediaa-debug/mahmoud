@@ -1,0 +1,5 @@
+{
+  "name": "mahmoud app",
+  "description": "An application to generate enhanced product images with AI, allowing customization of lighting and perspective.",
+  "requestFramePermissions": []
+}
